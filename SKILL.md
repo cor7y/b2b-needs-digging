@@ -1,6 +1,7 @@
 ---
 name: "digging"
 description: "结合项目的最新资料与已有资料，挖掘表象下的真实需求，再与用户讨论推导判断，输出需求分析。"
+disable-model-invocation: true
 ---
 
 # 需求深挖
