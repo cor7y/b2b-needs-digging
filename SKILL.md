@@ -1,6 +1,6 @@
 ---
 name: "digging"
-description: "结合项目的最新资料与已有资料，挖掘表象下的真实需求，再与用户讨论推导判断，输出需求分析。"
+description: "Uncovers the real needs behind surface requests by combining the project's latest and existing materials, reasons through judgments with the user, and outputs a needs analysis."
 disable-model-invocation: true
 ---
 
